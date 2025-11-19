@@ -1,0 +1,2 @@
+INSERT INTO Suppliers (CompanyName, ContactName, ContactTitle, Address, City, Region, PostalCode, Country, Phone)
+VALUES ('Najib Supplies', 'Najib Hassan', 'Owner', '123 Main St', 'Seattle', NULL, '98101', 'USA', '2060000000');

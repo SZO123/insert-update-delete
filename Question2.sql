@@ -1,0 +1,2 @@
+INSERT INTO Products (ProductName, SupplierID, CategoryID, QuantityPerUnit, UnitPrice, UnitsInStock, UnitsOnOrder, ReorderLevel, Discontinued)
+VALUES ('Najib Special Tea', (SELECT SupplierID FROM Suppliers WHERE CompanyName = 'Najib Supplies'), 1, '10 boxes', 10.00, 20, 0, 5, 0);
